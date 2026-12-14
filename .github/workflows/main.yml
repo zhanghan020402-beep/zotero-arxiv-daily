@@ -9,7 +9,7 @@ on:
   #      default: "0"
   #      type: string    
   schedule:
-    - cron: '11 20 * * *'
+    - cron: '27 5 * * *'
 
 jobs:
   calculate-and-send:
